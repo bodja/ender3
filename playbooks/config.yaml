@@ -1,3 +1,5 @@
+- import_playbook: require-board.yaml
+
 - name: Printer configs
   hosts: rpi
   vars_files:
@@ -17,6 +19,7 @@
     ansible.builtin.stat:
       path: '/etc/systemd/system/{{ service_name }}.service'
     register: klipper_unit
+    tags: always
 
   # before the config, which fails to load if the section is unknown
   - name: Install the klipper extras
@@ -30,11 +33,32 @@
                 playbook_dir + '/../config/klipper-extras/*.py',
                 wantlist=True) }}
     notify: Restart klipper
+    tags: extras
+
+  # moonraker nags about untracked source files, and its forced update runs git clean, which
+  # would delete them. ignored files survive both, and info/exclude is local so pulls keep it
+  - name: Hide the klipper extras from the klipper repo
+    ansible.builtin.lineinfile:
+      path: '{{ dir }}/.git/info/exclude'
+      line: '/klippy/extras/{{ item | basename }}'
+      create: true
+      mode: '0644'
+    loop: >-
+      {{ lookup('ansible.builtin.fileglob',
+                playbook_dir + '/../config/klipper-extras/*.py',
+                wantlist=True) }}
+    tags: extras
 
   # flattened because SAVE_CONFIG refuses to overwrite a value set in an include
-  - name: Assemble printer.cfg from the config fragments
+  - name: 'Assemble printer.cfg from the {{ BOARD }} config fragments'
     ansible.builtin.assemble:
-      src: ../config/printer/
+      src: '../config/{{ BOARD }}/'
       dest: '{{ PRINTER_CONFIG_DIR }}/printer.cfg'
       remote_src: false
+      # without this the next section starts on the line straight after the previous one.
+      # it gives two blank lines, not one: remote_src false runs ansible's action plugin,
+      # whose `delimiter[-1] != b'\n'` compares an int to bytes and so always appends
+      # another newline. one blank line is not reachable here, so two it is
+      delimiter: '\n'
     notify: Restart klipper
+    tags: printer_cfg

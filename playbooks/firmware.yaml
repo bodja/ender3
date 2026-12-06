@@ -1,3 +1,16 @@
+- import_playbook: require-board.yaml
+
+# Builds and flashes over serial, which only the melzi does. The skr reads firmware off its own
+# sd card, so there is nothing here to automate: ssh in, `make`, and copy the .bin onto the card.
+- name: Check the board flashes over serial
+  hosts: localhost
+  gather_facts: false
+  tasks:
+    - name: Refuse a board that does not flash over serial
+      ansible.builtin.fail:
+        msg: '{{ BOARD }} reads firmware off its own sd card - see its doc under docs/boards/'
+      when: BOARD != 'melzi'
+
 - name: Firmware
   hosts: rpi
   tasks:
@@ -8,6 +21,7 @@
       loop:
         - { file: vars/klipper.yaml, name: klipper }
 
+    # klipper holds the serial port the flash needs
     - name: 'Stop {{ service_name }}.service'
       ansible.builtin.systemd_service:
         name: '{{ service_name }}.service'
@@ -24,7 +38,7 @@
       args:
         chdir: '{{ klipper.dir }}'
 
-    - name: 'Stop {{ service_name }}.service'
+    - name: 'Start {{ service_name }}.service'
       ansible.builtin.systemd_service:
         name: '{{ service_name }}.service'
         state: started

@@ -1,3 +1,6 @@
+- name: Require a board before anything touches the pi
+  import_playbook: playbooks/require-board.yaml
+
 - name: Run prepare playbook
   import_playbook: playbooks/prepare.yaml
 

@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1140" font-family="Helvetica, Arial, sans-serif">
+<rect width="1500" height="1140" fill="#fff"/>
+<rect x="20" y="20" width="1460" height="1100" rx="0" fill="none" stroke="#444" stroke-width="1"/>
+<rect x="300" y="50" width="900" height="55" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<line x1="750" y1="50" x2="750" y2="105" stroke="#444" stroke-width="1.4"/>
+<text x="750" y="42" font-size="16" text-anchor="middle" fill="#1c1c1c" font-weight="bold">24V PSU</text>
+<text x="525" y="90" font-size="34" text-anchor="middle" fill="#1c1c1c" font-weight="normal">−</text>
+<text x="975" y="90" font-size="34" text-anchor="middle" fill="#d0281e" font-weight="normal">+</text>
+<rect x="60.0" y="300.0" width="1377.6" height="722.4" rx="8" fill="#fafafa" stroke="#999" stroke-width="1.2"/>
+<rect x="590.3" y="300.0" width="317.0" height="722.4" rx="0" fill="#f1f1f1" stroke="#bbb" stroke-width="1"/>
+<text x="71.2" y="1014.6" font-size="11" text-anchor="start" fill="#777" font-weight="normal">enclosure with the lid off</text>
+<text x="1426.4" y="1014.6" font-size="11" text-anchor="end" fill="#777" font-weight="normal">vent slots along this wall</text>
+<text x="900.0" y="1016.2" font-size="10" text-anchor="end" fill="#777" font-weight="normal">module plate</text>
+<rect x="256.0" y="311.2" width="56.0" height="33.6" rx="0" fill="#fff" stroke="#1c1c1c" stroke-width="1.4"/>
+<text x="284.0" y="332.5" font-size="13" text-anchor="middle" fill="#1c1c1c" font-weight="normal">24V −</text>
+<rect x="340.0" y="311.2" width="56.0" height="33.6" rx="0" fill="#fff" stroke="#d0281e" stroke-width="1.4"/>
+<text x="368.0" y="332.5" font-size="13" text-anchor="middle" fill="#d0281e" font-weight="normal">24V +</text>
+<text x="247.6" y="331.4" font-size="10" text-anchor="end" fill="#777" font-weight="normal">wagos</text>
+<circle cx="326.0" cy="245" r="21" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<text x="326.0" y="243" font-size="10.5" text-anchor="middle" fill="#2f62c9" font-weight="normal">LED</text>
+<text x="326.0" y="255" font-size="10.5" text-anchor="middle" fill="#2f62c9" font-weight="normal">24V</text>
+<rect x="653.6" y="353.2" width="190.4" height="106.4" rx="4" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<rect x="657.0" y="359.9" width="31.9" height="41.5" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<rect x="657.0" y="411.4" width="31.9" height="41.5" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<rect x="807.0" y="385.7" width="32.5" height="41.4" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<rect x="729.2" y="359.9" width="65.5" height="42.6" rx="0" fill="#f3d6d3" stroke="#444" stroke-width="1.4"/>
+<circle cx="744.9" cy="429.4" r="17.639999999999997" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<text x="693.9" y="385.1" font-size="9.5" text-anchor="start" fill="#1c1c1c" font-weight="normal">RELAY</text>
+<text x="693.9" y="436.6" font-size="9.5" text-anchor="start" fill="#1c1c1c" font-weight="normal">PI</text>
+<text x="802.6" y="410.9" font-size="9.5" text-anchor="end" fill="#1c1c1c" font-weight="normal">24V</text>
+<text x="648.0" y="396.3" font-size="12" text-anchor="end" fill="#d0281e" font-weight="normal">+</text>
+<text x="648.0" y="447.8" font-size="12" text-anchor="end" fill="#d0281e" font-weight="normal">+</text>
+<text x="849.6" y="432.2" font-size="12" text-anchor="start" fill="#d0281e" font-weight="normal">+</text>
+<text x="737.6" y="491.5" font-size="17" text-anchor="middle" fill="#1c1c1c" font-weight="bold">converter</text>
+<text x="737.6" y="509.4" font-size="10" text-anchor="middle" fill="#777" font-weight="normal">24V to 5V</text>
+<circle cx="675.8" cy="373.7" r="3" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="675.8" cy="387.7" r="3" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="675.8" cy="425.2" r="3" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="675.8" cy="439.2" r="3" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="826.0" cy="399.4" r="3" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="826.0" cy="413.4" r="3" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<rect x="168.1" y="423.2" width="314.1" height="476.0" rx="8" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<rect x="445.8" y="461.8" width="33.1" height="286.2" rx="3" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<rect x="302.5" y="535.2" width="78.9" height="78.4" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<rect x="293.5" y="412.0" width="62.2" height="84.0" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<rect x="160.8" y="460.7" width="30.8" height="45.4" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<rect x="160.8" y="562.1" width="68.3" height="84.0" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<rect x="155.2" y="702.6" width="83.4" height="39.2" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<rect x="177.6" y="793.4" width="100.8" height="116.4" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<rect x="288.5" y="813.5" width="87.3" height="100.3" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<rect x="387.0" y="813.5" width="87.4" height="100.3" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<text x="324.9" y="459.6" font-size="9.5" text-anchor="middle" fill="#777" font-weight="normal">SD</text>
+<text x="198.9" y="489.3" font-size="9.5" text-anchor="start" fill="#777" font-weight="normal">micro-USB, empty</text>
+<text x="195.0" y="609.1" font-size="9.5" text-anchor="middle" fill="#777" font-weight="normal">HDMI</text>
+<text x="228.0" y="856.6" font-size="9.5" text-anchor="middle" fill="#777" font-weight="normal">LAN</text>
+<text x="197.2" y="726.7" font-size="9.5" text-anchor="middle" fill="#777" font-weight="normal">audio</text>
+<text x="381.4" y="939.5" font-size="10" text-anchor="middle" fill="#777" font-weight="normal">USB to the mainboard, data only</text>
+<text x="300.8" y="788.3" font-size="15" text-anchor="middle" fill="#1c1c1c" font-weight="bold">Raspberry Pi 3B</text>
+<circle cx="455.1" cy="469.7" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="469.7" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="455.1" cy="483.9" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="483.9" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="455.1" cy="498.1" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="498.1" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="455.1" cy="512.4" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="512.4" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="455.1" cy="526.6" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="526.6" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="455.1" cy="540.8" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="540.8" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="455.1" cy="555.0" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="555.0" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="455.1" cy="569.2" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="569.2" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="455.1" cy="583.5" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="583.5" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="455.1" cy="597.7" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="597.7" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="455.1" cy="611.9" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="611.9" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="455.1" cy="626.1" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="626.1" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="455.1" cy="640.4" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="640.4" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="455.1" cy="654.6" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="654.6" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="455.1" cy="668.8" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="668.8" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="455.1" cy="683.0" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="683.0" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="455.1" cy="697.3" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="697.3" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="455.1" cy="711.5" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="711.5" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="455.1" cy="725.7" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="725.7" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="455.1" cy="739.9" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="739.9" r="2.4" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="469.7" r="4" fill="#d0281e" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="483.9" r="4" fill="#d0281e" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="498.1" r="4" fill="#1c1c1c" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="512.4" r="4" fill="#2f62c9" stroke="#fff" stroke-width="0.8"/>
+<circle cx="455.1" cy="526.6" r="4" fill="#1c1c1c" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="526.6" r="4" fill="#2f9a3c" stroke="#fff" stroke-width="0.8"/>
+<circle cx="469.4" cy="739.9" r="4" fill="#d8a100" stroke="#fff" stroke-width="0.8"/>
+<text x="440.8" y="472.9" font-size="9.5" text-anchor="end" fill="#555" font-weight="normal">2</text>
+<text x="440.8" y="487.09999999999997" font-size="9.5" text-anchor="end" fill="#555" font-weight="normal">4</text>
+<text x="440.8" y="501.3" font-size="9.5" text-anchor="end" fill="#555" font-weight="normal">6</text>
+<text x="440.8" y="515.6" font-size="9.5" text-anchor="end" fill="#555" font-weight="normal">8</text>
+<text x="440.8" y="529.8000000000001" font-size="9.5" text-anchor="end" fill="#555" font-weight="normal">9, 10</text>
+<text x="440.8" y="743.1" font-size="9.5" text-anchor="end" fill="#555" font-weight="normal">40</text>
+<text x="264.4" y="650.0" font-size="11" text-anchor="end" fill="#1c1c1c" font-weight="bold">2</text>
+<text x="272.8" y="650.0" font-size="11" text-anchor="start" fill="#1c1c1c" font-weight="normal">5V in, from PI +</text>
+<text x="264.4" y="666.0" font-size="11" text-anchor="end" fill="#1c1c1c" font-weight="bold">6</text>
+<text x="272.8" y="666.0" font-size="11" text-anchor="start" fill="#1c1c1c" font-weight="normal">ground in, from PI −</text>
+<text x="264.4" y="682.0" font-size="11" text-anchor="end" fill="#1c1c1c" font-weight="bold">4</text>
+<text x="272.8" y="682.0" font-size="11" text-anchor="start" fill="#1c1c1c" font-weight="normal">fan 5V</text>
+<text x="264.4" y="698.0" font-size="11" text-anchor="end" fill="#1c1c1c" font-weight="bold">9</text>
+<text x="272.8" y="698.0" font-size="11" text-anchor="start" fill="#1c1c1c" font-weight="normal">fan ground</text>
+<text x="264.4" y="714.0" font-size="11" text-anchor="end" fill="#1c1c1c" font-weight="bold">8</text>
+<text x="272.8" y="714.0" font-size="11" text-anchor="start" fill="#1c1c1c" font-weight="normal">fan PWM, GPIO14</text>
+<text x="264.4" y="730.0" font-size="11" text-anchor="end" fill="#1c1c1c" font-weight="bold">10</text>
+<text x="272.8" y="730.0" font-size="11" text-anchor="start" fill="#1c1c1c" font-weight="normal">fan RPM</text>
+<text x="264.4" y="746.0" font-size="11" text-anchor="end" fill="#1c1c1c" font-weight="bold">40</text>
+<text x="272.8" y="746.0" font-size="11" text-anchor="start" fill="#1c1c1c" font-weight="normal">relay signal, GPIO21</text>
+<rect x="496.8" y="557.6" width="78.4" height="78.4" rx="5" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<circle cx="536.0" cy="596.8" r="33" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<circle cx="536.0" cy="596.8" r="11" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<text x="536.0" y="656.2" font-size="9.5" text-anchor="middle" fill="#777" font-weight="normal">pi fan, not to scale:</text>
+<text x="536.0" y="668.5" font-size="9.5" text-anchor="middle" fill="#777" font-weight="normal">it sits in the lid</text>
+<text x="536.0" y="680.8" font-size="9.5" text-anchor="middle" fill="#777" font-weight="normal">over the pi</text>
+<rect x="635.1" y="569.9" width="227.4" height="368.5" rx="3" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<rect x="678.2" y="570.5" width="137.8" height="76.1" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<rect x="673.2" y="665.7" width="151.2" height="176.9" rx="3" fill="#dfe8f6" stroke="#444" stroke-width="1.4"/>
+<rect x="702.9" y="895.8" width="87.9" height="42.6" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<text x="748.8" y="728.4" font-size="13" text-anchor="middle" fill="#1c1c1c" font-weight="bold">SONGLE</text>
+<text x="748.8" y="750.2" font-size="10.5" text-anchor="middle" fill="#1c1c1c" font-weight="normal">SLA-05VDC-SL-C</text>
+<text x="748.8" y="770.4" font-size="10.5" text-anchor="middle" fill="#1c1c1c" font-weight="normal">30A</text>
+<text x="748.8" y="874.6" font-size="11" text-anchor="middle" fill="#777" font-weight="normal">relay board</text>
+<circle cx="704.4" cy="608.6" r="12" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<circle cx="747.1" cy="608.6" r="12" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<circle cx="789.8" cy="608.6" r="12" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<circle cx="718.8" cy="917.1" r="3" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="746.8" cy="917.1" r="3" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="774.8" cy="917.1" r="3" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<rect x="1021.5" y="373.9" width="393.7" height="564.5" rx="6" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<rect x="1023.2" y="391.3" width="57.7" height="55.4" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<rect x="1023.2" y="465.2" width="57.7" height="54.3" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<rect x="1023.2" y="524.0" width="57.7" height="54.9" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<rect x="1245.0" y="914.3" width="48.7" height="24.1" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<rect x="1320.0" y="865.6" width="78.4" height="72.8" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<text x="1088.2" y="425.4" font-size="9.5" text-anchor="start" fill="#777" font-weight="normal">24V in</text>
+<text x="1033.3" y="407.5" font-size="11" text-anchor="middle" fill="#1c1c1c" font-weight="normal">−</text>
+<text x="1071.9" y="407.5" font-size="11" text-anchor="middle" fill="#d0281e" font-weight="normal">+</text>
+<text x="1088.2" y="497.1" font-size="9.5" text-anchor="start" fill="#777" font-weight="normal">bed</text>
+<text x="1088.2" y="556.5" font-size="9.5" text-anchor="start" fill="#777" font-weight="normal">hotend</text>
+<text x="1311.6" y="902.6" font-size="10" text-anchor="end" fill="#777" font-weight="normal">USB from the pi, data only</text>
+<text x="1359.2" y="907.0" font-size="9.5" text-anchor="middle" fill="#777" font-weight="normal">SD</text>
+<text x="1219.2" y="664.0" font-size="16" text-anchor="middle" fill="#1c1c1c" font-weight="bold">mainboard</text>
+<text x="1219.2" y="684.2" font-size="10.5" text-anchor="middle" fill="#777" font-weight="normal">24V in is switched by the relay</text>
+<rect x="1378.8" y="412.0" width="31.9" height="68.3" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<text x="1369.3" y="450.6" font-size="9.5" text-anchor="end" fill="#777" font-weight="normal">X</text>
+<rect x="1378.8" y="521.8" width="31.9" height="68.3" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<text x="1369.3" y="560.4" font-size="9.5" text-anchor="end" fill="#777" font-weight="normal">Y</text>
+<rect x="1378.8" y="595.1" width="31.9" height="68.3" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<text x="1369.3" y="633.8" font-size="9.5" text-anchor="end" fill="#777" font-weight="normal">Z</text>
+<rect x="1378.8" y="667.9" width="31.9" height="68.3" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<text x="1369.3" y="706.6" font-size="9.5" text-anchor="end" fill="#777" font-weight="normal">Z</text>
+<rect x="1378.8" y="741.3" width="31.9" height="68.3" rx="0" fill="#fff" stroke="#444" stroke-width="1.4"/>
+<text x="1369.3" y="779.9" font-size="9.5" text-anchor="end" fill="#777" font-weight="normal">E</text>
+<text x="1369.3" y="399.7" font-size="9.5" text-anchor="end" fill="#777" font-weight="normal">motors</text>
+<circle cx="1039.4" cy="417.6" r="3" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<circle cx="1065.8" cy="417.6" r="3" fill="#444" stroke="#fff" stroke-width="0.8"/>
+<rect x="1218" y="1046" width="220" height="58" rx="0" fill="none" stroke="#444" stroke-width="1.4"/>
+<text x="1230" y="1070" font-size="20" text-anchor="start" fill="#1c1c1c" font-weight="bold">wiring</text>
+<text x="1230" y="1093" font-size="11.5" text-anchor="start" fill="#555" font-weight="normal">ender 3 enclosure</text>
+<text x="1426" y="1093" font-size="11.5" text-anchor="end" fill="#555" font-weight="normal">04.12.26</text>
+<path d="M330,105 L330,150 L270.0,150 L270.0,311.2" fill="none" stroke="#1c1c1c" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M800,105 L800,175 L382.0,175 L382.0,311.2" fill="none" stroke="#d0281e" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M700,105 L700,130 L795.5,130 A4.5,4.5 0 0 1 804.5,130 L870.3,130 A4.5,4.5 0 0 1 879.3,130 L1039.4,130 L1039.4,417.6" fill="none" stroke="#1c1c1c" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M874.8,105 L874.8,535.2 L747.1,535.2 L747.1,608.6" fill="none" stroke="#d0281e" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M704.4,608.6 L704.4,552.0 L742.6,552.0 A4.5,4.5 0 0 1 751.6,552.0 L972.8,552.0 L972.8,367.2 L1034.9,367.2 A4.5,4.5 0 0 1 1043.9,367.2 L1065.8,367.2 L1065.8,417.6" fill="none" stroke="#d0281e" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M300.8,311.2 L300.8,245 L305.0,245" fill="none" stroke="#1c1c1c" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M351.2,311.2 L351.2,245 L347.0,245" fill="none" stroke="#d0281e" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M284.0,344.8 L284.0,361.6 L412.8,361.6 L412.8,337.5 L826.0,337.5 L826.0,399.4" fill="none" stroke="#1c1c1c" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M396.0,323.5 L855.2,323.5 L855.2,413.4 L826.0,413.4" fill="none" stroke="#d0281e" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M675.8,439.2 L618.9,439.2 A4.5,4.5 0 0 0 609.9,439.2 L604.9,439.2 A4.5,4.5 0 0 0 595.9,439.2 L547.2,439.2 L547.2,469.7 L529.3,469.7 A4.5,4.5 0 0 0 520.3,469.7 L469.4,469.7" fill="none" stroke="#d0281e" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M675.8,425.2 L618.9,425.2 A4.5,4.5 0 0 0 609.9,425.2 L604.9,425.2 A4.5,4.5 0 0 0 595.9,425.2 L524.8,425.2 L524.8,498.1 L469.4,498.1" fill="none" stroke="#1c1c1c" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M469.4,483.9 L520.3,483.9 A4.5,4.5 0 0 1 529.3,483.9 L561.2,483.9 L561.2,557.6" fill="none" stroke="#d0281e" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M469.4,512.4 L544.4,512.4 L544.4,557.6" fill="none" stroke="#2f62c9" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M455.1,526.6 L462.2,519.5 L527.6,519.5 L527.6,557.6" fill="none" stroke="#1c1c1c" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M469.4,526.6 L510.8,526.6 L510.8,557.6" fill="none" stroke="#2f9a3c" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M675.8,387.7 L614.4,387.7 L614.4,969.2 L718.8,969.2 L718.8,917.1" fill="none" stroke="#d0281e" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M675.8,373.7 L600.4,373.7 L600.4,983.2 L746.8,983.2 L746.8,917.1" fill="none" stroke="#1c1c1c" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M469.4,739.9 L502.4,739.9 L502.4,997.2 L774.8,997.2 L774.8,917.1" fill="none" stroke="#d8a100" stroke-width="1.8" stroke-linejoin="round"/>
+</svg>

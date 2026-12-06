@@ -1,0 +1,26 @@
+---
+# There is no default board. Forgetting -e BOARD= has to fail, because the alternative is
+# quietly acting on whichever board happened to be the default - flashing the wrong way,
+# or pushing one board's pin map to the other. Runs locally, before anything touches the pi.
+- name: Require a board
+  hosts: localhost
+  gather_facts: false
+  tasks:
+    - name: Find the board directories
+      ansible.builtin.find:
+        paths: '{{ playbook_dir }}/../config'
+        patterns: 00-base.cfg
+        recurse: true
+        depth: 2
+      # still has to run under --check, or the guard below has nothing to compare against
+      check_mode: false
+      register: board_markers
+
+    - name: Require a known board
+      ansible.builtin.fail:
+        msg: 'pass -e BOARD=<name>, one of: {{ boards | join(", ") }}'
+      vars:
+        boards: >-
+          {{ board_markers.files | map(attribute='path') | map('dirname')
+             | map('basename') | sort }}
+      when: BOARD is not defined or BOARD not in boards
