@@ -36,3 +36,10 @@ repos:
           - playbooks/avrdude.yaml
           - playbooks/firmware.yaml
           - playbooks/webcam.yaml
+      - id: extras-tests
+        name: extras-tests
+        language: system
+        pass_filenames: false
+        files: ^(config/klipper-extras|tests)/.*\.py$
+        # .venv's python 3.9 is ruff's target-version
+        entry: env PYTHONPATH=config/klipper-extras .venv/bin/python -m unittest discover -s tests -t .

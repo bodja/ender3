@@ -85,6 +85,19 @@ copies into Klipper's `klippy/extras/`.
 - [TEMPERATURE_WAIT](https://www.klipper3d.org/G-Codes.html#temperature_wait). The command
   `WAIT_BED_SOAK` blocks with, reading `[bed_soak]` as if it were a temperature sensor
 
+## Purge line
+`_LINE_PURGE` lays its line where `[purge_spot]`, from
+[purge_spot.py](config/klipper-extras/purge_spot.py), says. It goes in front of or left of the
+print when its bounds leave room, and otherwise slides along the front and left bed edges. Either
+way it stays outside the convex hull of every object, so no travel between parts crosses it. A
+Jinja template cannot call Python, so the macro reads the spot as `printer.purge_spot`, the status
+Klipper asks the module for at that moment.
+
+The extras' tests run on the Mac, and pre-commit runs them when an extra changes:
+```bash
+PYTHONPATH=config/klipper-extras .venv/bin/python -m unittest discover -s tests -t .
+```
+
 ## Configure slicer (I use PrusaSlicer)
 The Klipper macros do the heating, meshing, purging, pausing and parking, so the slicer only calls
 them: `START_PRINT`, `END_PRINT`, `PAUSE` and `M600` sit in the printer preset's custom G-code.
