@@ -15,8 +15,8 @@ Point = tuple[float, float]
 class PurgeSpot:
     """Publishes where _LINE_PURGE lays its line, clear of everything printed."""
 
-    # mm of filament, laid 1:1 along the line
-    LENGTH = 30.0
+    # mm of line, not of filament
+    LENGTH = 25.0
     # the string breaks over this much travel past the line
     SNAP_TRAVEL = 10.0
     # mm between the line positions tried along a bed edge

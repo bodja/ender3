@@ -31,12 +31,12 @@ class PurgeSpotTests(unittest.TestCase):
     def test_a_centred_print_purges_in_front_of_it(self) -> None:
         self.objects.define(self.CENTRED)
 
-        self.assertEqual(self.line(), ("X", 100.0, 70.0, 130.0))
+        self.assertEqual(self.line(), ("X", 102.5, 70.0, 127.5))
 
     def test_a_diagonal_print_purges_on_the_free_front_edge(self) -> None:
         self.objects.define(self.DIAGONAL)
 
-        self.assertEqual(self.line(), ("X", 95.0, 5.0, 125.0))
+        self.assertEqual(self.line(), ("X", 105.0, 5.0, 130.0))
 
     def test_a_print_filling_the_front_edge_purges_along_the_left_edge(self) -> None:
         self.objects.define([[4, 4], [226, 4], [226, 226]])
@@ -72,7 +72,7 @@ class PurgeSpotTests(unittest.TestCase):
         self.assertEqual(spot.get_status(0.0)["axis"], "")
 
     def test_unlabelled_objects_purge_in_the_front_left_corner(self) -> None:
-        self.assertEqual(self.line(), ("X", 5.0, 5.0, 35.0))
+        self.assertEqual(self.line(), ("X", 5.0, 5.0, 30.0))
 
     def test_the_line_is_placed_again_only_for_new_objects(self) -> None:
         self.objects.define(self.DIAGONAL)
