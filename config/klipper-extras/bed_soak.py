@@ -37,6 +37,7 @@ class BedSoak:
         self.last_target = 0.0
         self.soak_seconds = 0
         self.held_seconds = 0
+        self.settle_reported = False
         self.gave_up = False
         self.asked_at = 0.0
         self.waiting_since = 0.0
@@ -83,6 +84,7 @@ class BedSoak:
             self.last_target = target
             self.soak_seconds = 0
             self.held_seconds = 0
+            self.settle_reported = False
             self.samples.clear()
         elif self.soak_seconds or status["temperature"] >= target:
             # power saturates flat on the way up, which reads as settled
@@ -97,8 +99,9 @@ class BedSoak:
             self.held_seconds = 0
             return
         self.held_seconds += 1
-        # said once, because soak_seconds keeps climbing after the wait ends
-        if self.held_seconds == self.hold:
+        # a wobble restarts the hold all through the print, so only the first is said
+        if self.held_seconds == self.hold and not self.settle_reported:
+            self.settle_reported = True
             self.gcode.respond_info(f"{self.name}: settled after {self.soak_seconds}s")
 
     def _reading(self) -> float:
